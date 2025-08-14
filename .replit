@@ -1,2 +1,46 @@
+modules = ["python-3.11"]
 [agent]
 expertMode = true
+
+[nix]
+channel = "stable-25_05"
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Discord Security Bot"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "discord_bot"
+
+[[workflows.workflow]]
+name = "Discord Security Bot"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "pip install discord.py aiosqlite aiohttp aiohttp-cors && python main.py"
+waitForPort = 5000
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[workflows.workflow]]
+name = "discord_bot"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "pip install discord.py aiosqlite aiohttp aiohttp-cors && python main.py"
+
+[[ports]]
+localPort = 5000
+externalPort = 80

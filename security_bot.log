@@ -1,0 +1,26 @@
+2025-08-14 00:32:11,967 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-14 00:32:11,967 - root - ERROR - DISCORD_TOKEN environment variable not found!
+2025-08-14 00:32:32,931 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-14 00:32:32,932 - root - ERROR - DISCORD_TOKEN environment variable not found!
+2025-08-14 01:02:04,028 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-14 01:02:04,028 - discord.client - INFO - logging in using static token
+2025-08-14 01:02:04,581 - root - INFO - Database initialized successfully
+2025-08-14 01:02:04,591 - root - INFO - Loaded cog: cogs.moderation
+2025-08-14 01:02:04,596 - root - INFO - Loaded cog: cogs.verification
+2025-08-14 01:02:04,601 - root - INFO - Loaded cog: cogs.antiraid
+2025-08-14 01:02:04,607 - root - INFO - Loaded cog: cogs.logging
+2025-08-14 01:02:04,744 - root - INFO - Dashboard web server started on http://0.0.0.0:5000
+2025-08-14 01:02:04,745 - root - INFO - Loaded cog: cogs.dashboard
+2025-08-14 01:02:05,148 - root - INFO - Synced 17 slash commands
+2025-08-14 01:02:05,411 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 1996cf414a7069e816db6edd7ae1e478).
+2025-08-14 01:02:05,661 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-14 01:02:05,661 - discord.client - INFO - logging in using static token
+2025-08-14 01:02:06,055 - root - INFO - Database initialized successfully
+2025-08-14 01:02:06,059 - root - INFO - Loaded cog: cogs.moderation
+2025-08-14 01:02:06,060 - root - INFO - Loaded cog: cogs.verification
+2025-08-14 01:02:06,061 - root - INFO - Loaded cog: cogs.antiraid
+2025-08-14 01:02:06,062 - root - INFO - Loaded cog: cogs.logging
+2025-08-14 01:02:06,088 - root - ERROR - Failed to start web server: [Errno 98] error while attempting to bind on address ('0.0.0.0', 5000): address already in use
+2025-08-14 01:02:06,088 - root - INFO - Loaded cog: cogs.dashboard
+2025-08-14 01:02:07,417 - root - INFO - Kaoruko Waguri#7908 has connected to Discord!
+2025-08-14 01:02:07,418 - root - INFO - Bot is in 1 servers

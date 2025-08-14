@@ -1,0 +1,63 @@
+{
+    "moderation": {
+        "auto_moderate": true,
+        "delete_spam": true,
+        "timeout_duration": 600,
+        "max_warnings": 3,
+        "escalation_enabled": true
+    },
+    "spam_filter": {
+        "enabled": true,
+        "message_threshold": 5,
+        "time_window": 10,
+        "duplicate_threshold": 3,
+        "caps_threshold": 0.7,
+        "emoji_threshold": 10
+    },
+    "content_filter": {
+        "enabled": true,
+        "profanity_filter": true,
+        "link_filter": true,
+        "invite_filter": true,
+        "attachment_filter": true,
+        "allowed_domains": [],
+        "blocked_words": []
+    },
+    "verification": {
+        "enabled": false,
+        "method": "reaction",
+        "timeout": 600,
+        "verified_role": null,
+        "unverified_role": null,
+        "welcome_channel": null
+    },
+    "antiraid": {
+        "enabled": true,
+        "join_threshold": 10,
+        "time_window": 60,
+        "account_age_threshold": 7,
+        "lockdown_duration": 300,
+        "auto_ban": false
+    },
+    "logging": {
+        "enabled": true,
+        "log_channel": null,
+        "log_deletions": true,
+        "log_edits": true,
+        "log_joins": true,
+        "log_leaves": true,
+        "log_moderation": true,
+        "log_voice": true
+    },
+    "permissions": {
+        "admin_roles": [],
+        "mod_roles": [],
+        "immune_roles": [],
+        "immune_users": []
+    },
+    "notifications": {
+        "dm_on_action": true,
+        "ping_mods": true,
+        "security_alerts": true
+    }
+}
